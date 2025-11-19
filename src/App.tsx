@@ -22,7 +22,7 @@ import {
   mockMyReviews,
 } from "./lib/mockData";
 import { Toaster } from "./components/ui/sonner";
-import { toast } from "sonner@2.0.3";
+import { toast } from "sonner";
 
 type Page =
   | "main"
@@ -68,13 +68,13 @@ export default function App() {
   const handleLogin = () => {
     setIsLoggedIn(true);
     setCurrentPage("main");
-    toast.success("로그인되었습니다!");
+    toast.success("로그인되었습니다");
   };
 
   const handleLogout = () => {
     setIsLoggedIn(false);
-    setCurrentPage("splash");
-    toast.success("로그아웃되었습니다!");
+    setCurrentPage("main");
+    toast.success("로그아웃되었습니다");
   };
 
   const handleSignup = () => {
@@ -87,7 +87,7 @@ export default function App() {
 
   const handleDeleteAccount = () => {
     setIsLoggedIn(false);
-    setCurrentPage("splash");
+    setCurrentPage("main");
     toast.success("계정이 삭제되었습니다.");
   };
 
